@@ -4,11 +4,14 @@
 
 Final Fantasy I: Rebalanced adjusts class growth, spells, equipment, enemies, encounters, and the economy. It keeps the original six classes and their promotions, the four-character party, and turn-based combat.
 
-## Download v1.0
+## Download v1.1
 
-- [Download the v1.0 patch ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Rebalanced/releases/download/v1.0/Final_Fantasy_I_Rebalanced_v1.0.zip)
-- [SHA-256 checksum](https://github.com/RetchERez/Final-Fantasy-I-PSP-Rebalanced/releases/download/v1.0/Final_Fantasy_I_Rebalanced_v1.0.zip.sha256)
-- [Numerical changelog](readme.txt) with original and final gameplay values
+v1.1 is a one-step BPS patch for the U.S. retail **FW3.03** ISO with CRC32 `A3D9CF51`. It produces the same patched ISO as v1.0, so players already on `1C8FAA21` have the same build.
+
+- [Download the v1.1 patch ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Rebalanced/releases/download/v1.1/Final_Fantasy_I_Rebalanced_v1.1_USA_FW3.03_A3D9CF51.zip)
+- [SHA-256 checksum](https://github.com/RetchERez/Final-Fantasy-I-PSP-Rebalanced/releases/download/v1.1/Final_Fantasy_I_Rebalanced_v1.1_USA_FW3.03_A3D9CF51.zip.sha256)
+- [Numerical changelog](readme.txt) with v1.0 development-source values and final gameplay values
+- [Legacy v1.0 release](https://github.com/RetchERez/Final-Fantasy-I-PSP-Rebalanced/releases/tag/v1.0) for source CRC32 `899C54CA`
 
 ## Bonus dungeons
 
@@ -36,14 +39,19 @@ After beating an alternate Soul of Chaos boss, you can walk back through its ent
 | Source ISO property | Required value |
 | --- | --- |
 | Size | `198,115,328` bytes |
-| CRC32 | `899C54CA` |
-| SHA-256 | `c75e97f55fbacd7663121204d87644f6c21dd5b84670a6e3aa5fae091bb56c56` |
+| U.S. disc revision | FW3.03 (`ULUS-10251`, [Redump disc 2809](https://redump.info/disc/2809)) |
+| CRC32 | `A3D9CF51` |
+| SHA-256 | `5afa770b7703ed013e36d34bf2b52f39dc32870809f4296c8000d33cd7c77eda` |
+
+The patch accepts the FW3.03 ISO listed above. U.S. FW6.00 and European ISOs have different checksums.
 
 The patched ISO’s SHA-256 is `930f4e5de3bc36a36fb464acf0372227b4217f15a3a812d82b3dc4fc441a3be3`.
 
 Start a new game to use the revised starting stats and growth from level 1. Existing in-game saves retain the stats already earned. When updating from an earlier build, start PPSSPP fresh and load an in-game save made outside the bonus dungeons. Avoid loading emulator save states made with a different build.
 
 ## Testing scope
+
+Floating IPS applied the v1.1 patch to the verified retail input and reproduced the v1.0 ISO byte for byte.
 
 The Checkpoint 26 playtest record reports a Chaos victory, completion of the credits, and a Game Clear save reloaded in a separate PPSSPP session. The run started from an imported save, so this evidence covers the ending and clear-data flow. Hardware compatibility and continuous New Game progression remain unverified.
 
