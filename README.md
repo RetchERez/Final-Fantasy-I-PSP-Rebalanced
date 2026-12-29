@@ -56,3 +56,7 @@ Floating IPS applied the v1.1 patch to the verified retail input and reproduced 
 The Checkpoint 26 playtest record reports a Chaos victory, completion of the credits, and a Game Clear save reloaded in a separate PPSSPP session. The run started from an imported save, so this evidence covers the ending and clear-data flow. Hardware compatibility and continuous New Game progression remain unverified.
 
 The project is an unofficial fan modification distributed as a BPS patch. You supply your own compatible game image.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
